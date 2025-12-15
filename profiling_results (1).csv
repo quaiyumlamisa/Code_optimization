@@ -1,0 +1,27 @@
+problem_index,title,difficulty,baseline_correct,baseline_total,baseline_avg_time,baseline_avg_memory,optimized_correct,optimized_avg_time,optimized_avg_memory
+1,Two Sum,,5,6,0.0025,56,5,0.0025,48
+2,Add Two Numbers,Medium,6,6,0.0035,96,6,0.0025,80
+4,Median of Two Sorted Arrays,,5,5,0.0015,56,5,0.0015,56
+7,Reverse Integer,,6,6,0.0035,88,6,0.0025,56
+8,String to Integer (atoi),,6,6,0.0065,160,6,0.0065,144
+10,Regular Expression Matching,,6,6,0.0085,120,6,0.0025,80
+12,Integer to Roman,,6,6,0.0025,72,6,0.0035,88
+13,Roman to Integer,,6,6,0.0025,96,6,0.0025,72
+14,Longest Common Prefix,Easy,5,5,0.0045,80,5,0.0045,72
+15,3Sum,,6,6,0.0075,184,6,0.0075,168
+18,4Sum,,5,5,0.0095,192,5,0.0095,152
+20,Valid Parentheses,Easy,6,6,0.0035,80,6,0.0055,104
+23,Merge k Sorted Lists,,6,6,0.0045,104,6,0.0015,48
+25,Reverse Nodes in k-Group,,5,5,0.0025,80,5,0.0025,48
+27,Remove Element,,5,5,0.0025,56,3,0.0025,16
+28,Find the Index of the First Occurrence in a String,,5,5,0.0035,56,5,0.0005,16
+29,Divide Two Integers,,5,5,0.0045,112,5,0.0005,16
+35,Search Insert Position,,6,6,0.0035,88,6,0.0025,72
+38,Count and Say,,5,5,0.0035,104,5,0.0035,112
+41,First Missing Positive,,6,6,0.0045,72,6,0.0045,80
+43,Multiply Strings,,5,5,0.0045,104,5,0.0045,96
+46,Permutations,,6,6,0.0035,128,1,0.0025,96
+48,Rotate Image,,0,5,0.0035,56,0,0.0025,88
+58,Length of Last Word,,6,6,0.0025,72,6,0.0025,64
+66,Plus One,,6,6,0.0025,64,0,0.0025,72
+69,Sqrt(x),,5,5,0.0045,104,5,0.0025,72
